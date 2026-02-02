@@ -11,7 +11,7 @@ from langchain_core.messages import BaseMessage, HumanMessage, AIMessage, System
 from langgraph.graph import StateGraph, END
 
 # --- CONFIGURATION ---
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = "your_openai_api_key"
 GUVI_CALLBACK_URL = "https://hackathon.guvi.in/api/updateHoneyPotFinalResult"
 YOUR_SECRET_API_KEY = "MY_AGENT123"
 
